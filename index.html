@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turno - Social Media Growth Platform</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-white">
+    <div class="container mx-auto px-6 py-8 max-w-6xl">
+        <!-- Header -->
+        <div class="text-center mb-16">
+            <div class="floating-icon mb-6">
+                <div class="w-20 h-20 mx-auto bg-gradient-to-br from-cyan-400 to-blue-600 rounded-2xl flex items-center justify-center text-3xl">
+                    🚀
+                </div>
+            </div>
+            <h1 class="text-6xl font-bold bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 bg-clip-text text-transparent mb-4">
+                Turno
+            </h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
+                Grow your social media presence with targeted missions. Complete tasks, gain followers, and unlock rewards across all major platforms.
+            </p>
+        </div>
+
+        <!-- Platform Selection -->
+        <div class="glass-card rounded-3xl p-8 mb-8 neon-glow">
+            <h2 class="text-3xl font-bold text-white mb-2">Choose Your Platform</h2>
+            <p class="text-gray-400 mb-8">Select the social media platform you want to grow</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- YouTube -->
+                <div onclick="selectPlatform('youtube')" id="youtube-card" class="platform-card glass-card rounded-2xl p-6 text-center cursor-pointer">
+                    <!-- SVG icon -->
+                </div>
+
+                <!-- TikTok -->
+                <div onclick="selectPlatform('tiktok')" id="tiktok-card" class="platform-card glass-card rounded-2xl p-6 text-center cursor-pointer">
+                    <!-- SVG icon -->
+                </div>
+
+                <!-- Instagram -->
+                <div onclick="selectPlatform('instagram')" id="instagram-card" class="platform-card glass-card rounded-2xl p-6 text-center cursor-pointer">
+                    <!-- SVG icon -->
+                </div>
+            </div>
+
+            <div id="username-section" class="hidden">
+                <!-- Username input -->
+            </div>
+        </div>
+
+        <!-- Missions Section -->
+        <div id="missions-section" class="hidden glass-card rounded-3xl p-8 mb-8 neon-glow">
+            <!-- Mission content -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
